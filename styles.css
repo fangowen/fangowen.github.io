@@ -292,6 +292,7 @@ h3 {
   flex-direction: column;
   min-height: 270px;
   padding: 20px;
+  position: relative;
   transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
 }
 
@@ -299,6 +300,17 @@ h3 {
   border-color: rgba(20, 107, 108, 0.45);
   box-shadow: 0 14px 34px rgba(28, 34, 31, 0.1);
   transform: translateY(-3px);
+}
+
+.project-card:focus-within {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+.project-card-title-link::after {
+  content: "";
+  inset: 0;
+  position: absolute;
 }
 
 .project-meta {
@@ -340,6 +352,8 @@ h3 {
   flex-wrap: wrap;
   gap: 16px;
   margin-top: 16px;
+  position: relative;
+  z-index: 1;
 }
 
 .project-link,
@@ -349,6 +363,108 @@ h3 {
   display: inline-flex;
   font-weight: 800;
   gap: 6px;
+}
+
+.project-page-header {
+  align-items: center;
+}
+
+.article-back {
+  color: var(--teal-dark);
+  font-weight: 800;
+}
+
+.article-back:hover,
+.article-source-links a:hover {
+  text-decoration: underline;
+}
+
+.project-page-main {
+  max-width: 1050px;
+  min-height: calc(100vh - 180px);
+  padding-bottom: 100px;
+  padding-top: clamp(36px, 6vw, 72px);
+}
+
+.article-overline {
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+  font-weight: 800;
+  gap: 18px;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+.project-article h1,
+.project-not-found h1 {
+  font-size: 3.5rem;
+  line-height: 1.08;
+  margin-bottom: 24px;
+  max-width: none;
+}
+
+.article-tags,
+.article-source-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.article-tags span {
+  background: rgba(20, 107, 108, 0.09);
+  border-radius: 4px;
+  color: var(--teal-dark);
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 7px 10px;
+}
+
+.article-source-links {
+  gap: 22px;
+  margin-top: 24px;
+}
+
+.article-source-links a {
+  color: var(--teal-dark);
+  font-weight: 800;
+}
+
+.article-body {
+  border-top: 1px solid var(--line);
+  font-size: 1.12rem;
+  line-height: 1.75;
+  margin-top: 40px;
+  max-width: 72ch;
+  padding-top: 32px;
+}
+
+.article-body p,
+.article-body ul,
+.article-body ol {
+  margin-bottom: 1.4em;
+}
+
+.article-body h2 {
+  font-size: 1.7rem;
+  line-height: 1.25;
+  margin-bottom: 16px;
+  margin-top: 2em;
+}
+
+.article-body h3 {
+  margin-top: 1.8em;
+}
+
+.article-body a {
+  color: var(--teal-dark);
+  text-decoration: underline;
+}
+
+.article-body img {
+  height: auto;
+  margin: 28px 0;
 }
 
 .experience-section {
@@ -597,5 +713,10 @@ code {
 
   .button {
     width: 100%;
+  }
+
+  .project-article h1,
+  .project-not-found h1 {
+    font-size: 2.4rem;
   }
 }
