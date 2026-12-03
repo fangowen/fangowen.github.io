@@ -21,44 +21,15 @@
     <script src="script.js" defer></script>
   </head>
   <body>
-    <header class="site-header" aria-label="Profile links">
-      <a class="brand" href="#top" aria-label="Owen Fang home">
-        <span>Owen Fang</span>
-      </a>
-      <div class="social-links">
-        <a class="social-button linkedin" href="https://www.linkedin.com/in/owen-fang-6a4a99293/" rel="noreferrer">
-          LinkedIn
-        </a>
-        <a class="social-button github" href="https://github.com/fangowen" rel="noreferrer">
-          GitHub
-        </a>
-      </div>
-    </header>
-
     <main id="top">
-      <section class="profile-hero" aria-label="Profile introduction">
+      <section class="profile-hero" aria-labelledby="profile-title">
         <div class="profile-copy">
-          <p class="kicker">Computer Science + Mathematics</p>
-          <p>
-            Hi I'm Owen, a CS + Math student at Virginia Tech. I played lacrosse for
-            16 years and now I'm bringing that competitive drive into tech.
-          </p>
-          <p>
-            A lot of my time goes into
-            exploring all the new AI tools and convincing myself I can build anything.
-          </p>
-          <p>
-            In my free time, I'm probably exploring the internet
-            (scrolling), playing video games, or contemplating buying something.
-          </p>
-          <p>
-            Feel free to reach out to me on LinkedIn!
-          </p>
-          <div class="profile-links">
+          <h1 id="profile-title">Hi, I'm Owen</h1>
+          <nav class="profile-links" aria-label="Portfolio links">
             <a href="#projects">Projects</a>
             <a href="#experience">Research</a>
             <a href="mailto:odfang25@gmail.com">Email</a>
-          </div>
+          </nav>
         </div>
         <button class="profile-photo" type="button" aria-label="Toggle profile photo">
           <img
@@ -73,20 +44,15 @@
       </section>
 
       <section class="content-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading projects-heading">
-          <p class="kicker">Selected work</p>
+        <div class="section-heading">
           <h2 id="projects-title">Projects</h2>
         </div>
-        <div class="projects-grid" data-projects aria-live="polite"></div>
+        <div class="projects-list" data-projects></div>
       </section>
 
       <section class="content-section experience-section" id="experience" aria-labelledby="experience-title">
         <div class="section-heading">
-          <div>
-            <p class="kicker">Background</p>
-            <h2 id="experience-title">Research</h2>
-          </div>
-         
+          <h2 id="experience-title">Research</h2>
         </div>
         <div class="experience-list" data-experience></div>
       </section>
@@ -107,17 +73,6 @@
         </details>
       </section>
 
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <div>
-          <p class="kicker"></p>
-          <h2 id="contact-title">Links</h2>
-        </div>
-        <div class="contact-links">
-          <a href="https://github.com/fangowen" rel="noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/owen-fang-6a4a99293/" rel="noreferrer">LinkedIn</a>
-          <a href="mailto:odfang25@gmail.com">Email</a>
-        </div>
-      </section>
     </main>
   </body>
 </html>

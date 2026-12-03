@@ -4,6 +4,7 @@ const experience = [
     organization: "Virginia Tech",
     period: "Aug 2025 - Present",
     location: "Blacksburg, VA",
+    color: "#861f41",
     summary:
       "Engineering low-latency LLM conversation agents and study infrastructure for human-centered AI research.",
     highlights: [
@@ -19,6 +20,7 @@ const experience = [
     organization: "Cal Poly Pomona",
     period: "May 2026 - Present",
     location: "Los Angeles, CA",
+    color: "#27734d",
     summary:
       "Conducting NSF-funded graph theory research on metric basis reconfiguration graphs for Cartesian products of complete graphs.",
     highlights: [
@@ -39,13 +41,9 @@ function renderProjects() {
   projectsContainer.innerHTML = projects
     .map(
       (project) => `
-        <article class="project-card">
+        <article class="project-card" style="--entry-accent: ${project.color}">
           <div class="project-meta">
-            <span>${project.type}</span>
-            <span>
-              <span class="project-dot" style="background: ${project.color}"></span>
-              ${project.year}
-            </span>
+            ${project.type} &middot; ${project.year}
           </div>
           <h3><a class="project-card-title-link" href="project.html?project=${project.slug}">${project.title}</a></h3>
           <p>${project.description}</p>
@@ -69,7 +67,7 @@ function renderExperience() {
   experienceContainer.innerHTML = experience
     .map(
       (item) => `
-        <article class="experience-item">
+        <article class="experience-item" style="--entry-accent: ${item.color}">
           <div class="experience-period">${item.period}</div>
           <div class="experience-body">
             <div class="experience-header">
