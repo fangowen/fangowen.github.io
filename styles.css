@@ -214,6 +214,33 @@ h3 {
   padding: 10px 0;
 }
 
+.profile-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.profile-socials a {
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: inline-flex;
+  height: 44px;
+  justify-content: center;
+  width: 44px;
+}
+
+.profile-socials a:hover,
+.profile-socials a:focus-visible {
+  border-color: currentColor;
+}
+
+.profile-socials svg {
+  fill: currentColor;
+  height: 22px;
+  width: 22px;
+}
+
 .profile-links a,
 .project-card-title-link,
 .project-link,
